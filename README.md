@@ -1,39 +1,33 @@
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&color=D63384&center=true&vCenter=true&width=650&lines=%E2%9C%A7+ASSIGNMENT+2+%E2%9C%A7;Computer+Science+Student+at+UTM;Industrial+Talk+1.0" alt="Assignment 2" />
+<img src="banner.svg" width="100%" alt="banner">
 
-<br>
+<img src="flow.svg" width="100%" alt="flow">
 
-<img src="https://img.shields.io/badge/Details-NALI-d63384?style=flat-square&labelColor=ff8fbd" alt="Details" />
-Date:  26 October 2026 <br>
-Time:  2.00 p.m. - 4.00 p.m. <br>
-Venue: Online Webex
+<p align="center"><img src="talk.jpg" width="340" alt="Industry Talk 1 poster"></p>
 
-<br><br>
+<img src="summary.svg" width="100%" alt="summary">
 
-<img src="https://img.shields.io/badge/Industrial-Talk-d63384?style=flat-square&labelColor=ff8fbd" alt="Industrial" />
-<img width="190" height="290" alt="135663" src="https://github.com/user-attachments/assets/3e5d78da-0c6d-4b71-84d4-41c0a068aade" />
+The talk explored how technology and business work together, using MyREDS (Resident Entry Detection System) as an example of managing visitors with QR invitations, access checks and digital records.
 
-<br><br>
+<img src="content.svg" width="100%" alt="content">
 
-<img src="https://img.shields.io/badge/Poster-d63384?style=flat-square&labelColor=ff8fbd" alt="Poster" />
-<img width="190" height="290" alt="135661" src="https://github.com/user-attachments/assets/a7460231-3186-48ad-9211-bbd21da24014" />
+Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak, CEO of AR Mechatronics PLT, spoke on going from developer to CEO.
 
-#
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&color=D63384&center=true&vCenter=true&width=700&lines=%E2%9C%A7+POSTER+ASSIGNMENT+%E2%9C%A7" alt="Poster Assignment" />
-</div>
-Through this assignment, we have learned that Information Communication Technology (ICT) is essential to play a meaningful role in industry. Therefore, we have created a poster to summarize the introduction and conclusion of this industrial talk. Moreover, we included our reflection and our understandings based on Professor Hafis' talk.
-<br><br>
+- **Beyond coding:** ask who will pay and whether the problem is worth funding.
+- **Sustainability:** revenue, scaling and subscriptions must cover running costs.
+- **TIS framework:** people, hardware, software, data and process work together, with attention to privacy and the PDPA.
+- **AI:** a supporting tool that works alongside people.
+- **Feedback:** stay open-minded and use it to improve the product.
 
-#
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&color=D63384&center=true&vCenter=true&width=700&lines=%E2%9C%A7+CONNECT+WITH+ME+%E2%9C%A7" alt="Connect With Me" />
-</div>
+<img src="reflect.svg" width="100%" alt="reflect">
 
-<div align="center">
-<p>Let's connect and share ideas!</p>
-<a href="https://github.com/Zerakhoo"><img src="https://img.shields.io/badge/GitHub-Zerakhoo-d63384?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="mailto:khooxin007@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-ff69b4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<h3>💗 Thank you for visiting! 💗</h3>
-<p>Keep exploring. Keep learning. Keep creating.</p>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc2d9,50:ff69b4,100:d63384&height=150&section=footer" alt="" />
-</div>
+- MyREDS is practical and convenient: quick guest QR codes help prevent long queues.
+- It can build trust between residents and management.
+- It turns the gate from a barrier into a smart, welcoming entrance.
+- It shows that ICT jobs matter because they solve real problems, and they need business awareness as well as coding.
+
+## Our poster
+
+<img src="poster.jpg" width="100%" alt="Group poster on MyREDS">
+
+---
+<p align="center">Khoo Xin (A26CS5059), Universiti Teknologi Malaysia
